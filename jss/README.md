@@ -47,7 +47,7 @@ const theme1 = {
 };
 ```
 
-## Provide die Themes mit hilfe des **ThemeProvider** von _react-jss_ und pass dem theme
+## Provide die Themes mit Hilfe des **ThemeProvider** von _react-jss_ und pass dem theme
 
 ```js
 import { ThemeProvider } from "react-jss";

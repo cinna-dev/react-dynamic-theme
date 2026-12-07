@@ -36,7 +36,7 @@ export const Theme1 = {
 };
 ```
 
-## Provide die Themes mit hilfe des **ThemeProvider** von styled-components und add die GlobalStyles inside
+## Provide die Themes mit Hilfe des **ThemeProvider** von styled-components und add die GlobalStyles inside
 
 ```js
 import { ThemeProvider } from "styled-components";
